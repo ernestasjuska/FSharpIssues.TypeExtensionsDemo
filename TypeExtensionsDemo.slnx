@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ThingsLibrary/ThingsLibrary.fsproj" />
+  <Project Path="TypeExtensionsDemo/TypeExtensionsDemo.csproj" />
+</Solution>
