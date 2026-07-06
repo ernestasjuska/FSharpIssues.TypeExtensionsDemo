@@ -16,3 +16,24 @@ module ThingExtensions =
     type ThingExtensionMethods =
         [<Extension>]
         static member GetTexture(x: Thing): string = x.Texture
+
+open ThingExtensions
+open System.Runtime.CompilerServices
+
+module ThingExtensionMethods2 =
+    let get_TextureFix(this: Thing) = this.Texture
+
+    [<SpecialName>]
+    [<Sealed>]
+    [<CompiledName("<G>$CB1060B9B8E6E0CF4796D8D9F652B67F")>]
+    type C1() =
+        [<ExtensionMarker("<M>$9E407C5424B735E28A38DE95816358BC")>]
+        [<CompiledName("get_TextureFix")>]
+        member _.TextureFix
+            with [<ExtensionMarker("<M>$9E407C5424B735E28A38DE95816358BC")>] get() = ""
+
+        [<SpecialName>]
+        [<Sealed>]
+        [<CompiledName("<M>$9E407C5424B735E28A38DE95816358BC")>]
+        type C2() = class end      
+        
