@@ -4,7 +4,7 @@ type Thing =
     | A
     | B
     | C
-
+      
 type Thing with
     static member Values = [A; B; C]
 
